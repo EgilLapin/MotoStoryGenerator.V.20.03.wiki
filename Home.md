@@ -7,7 +7,7 @@
 > > ### Don't know how to clone a Git Project?
 > Watch this: [IntelliJ IDEA. Cloning a Project from GitHub](https://www.youtube.com/watch?v=aBVOAnygcZw)
 
-> > ### I recommend listening to this while checking the project
+> > ### I recommend listening to this while researching the project
 > https://youtu.be/1RVTY8ztrQc
 
 

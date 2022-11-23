@@ -8,7 +8,7 @@
 > Watch this: [IntelliJ IDEA. Cloning a Project from GitHub](https://www.youtube.com/watch?v=aBVOAnygcZw)
 
 > > ### I recommend listening to this while checking the project
-> https://www.youtube.com/watch?v=1RVTY8ztrQc&list=OLAK5uy_ld5a9KDRRfApZG6q3hRULeIFIvvnGPcgQ&index=5
+<iframe width="560" height="315" src="https://www.youtube.com/embed/1RVTY8ztrQc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 
 

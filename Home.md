@@ -15,3 +15,4 @@ https://youtu.be/1RVTY8ztrQc
 [![Lines of Code](https://sonarcloud.io/api/project_badges/measure?project=EgilLapin_Basic_Java_Practice&metric=ncloc)](https://sonarcloud.io/summary/new_code?id=EgilLapin_Basic_Java_Practice)
 [![Bugs](https://sonarcloud.io/api/project_badges/measure?project=EgilLapin_Basic_Java_Practice&metric=bugs)](https://sonarcloud.io/summary/new_code?id=EgilLapin_Basic_Java_Practice)
 [![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=EgilLapin_Basic_Java_Practice&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=EgilLapin_Basic_Java_Practice)
+[![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=EgilLapin_Basic_Java_Practice&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=EgilLapin_Basic_Java_Practice)

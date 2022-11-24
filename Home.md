@@ -17,6 +17,6 @@ https://youtu.be/1RVTY8ztrQc
 [![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=EgilLapin_Basic_Java_Practice&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=EgilLapin_Basic_Java_Practice)
 [![Vulnerabilities](https://sonarcloud.io/api/project_badges/measure?project=EgilLapin_Basic_Java_Practice&metric=vulnerabilities)](https://sonarcloud.io/summary/new_code?id=EgilLapin_Basic_Java_Practice)
 
-![GitHub repo file count](https://img.shields.io/github/directory-file-count/EgilLapin/Basic_Java_Practice?style=plastic)
+https://img.shields.io/github/directory-file-count/EgilLapin/Basic_Java_Practice?style=plastic
 https://img.shields.io/tokei/lines/github/EgilLapin/Basic_Java_Practice
 

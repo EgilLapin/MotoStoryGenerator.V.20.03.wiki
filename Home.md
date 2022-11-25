@@ -8,7 +8,7 @@
 > Watch this: [IntelliJ IDEA. Cloning a Project from GitHub](https://www.youtube.com/watch?v=aBVOAnygcZw)
 
 > While reading the code, I recommend listening to this:
-https://youtu.be/1RVTY8ztrQc 
+https://youtu.be/L71fKxwBAAU
 
 [![SonarCloud](https://github.com/EgilLapin/Basic_Java_Practice/actions/workflows/build.yml/badge.svg)](https://github.com/EgilLapin/Basic_Java_Practice/actions/workflows/build.yml)
 [![Lines of Code](https://sonarcloud.io/api/project_badges/measure?project=EgilLapin_Basic_Java_Practice&metric=ncloc)](https://sonarcloud.io/summary/new_code?id=EgilLapin_Basic_Java_Practice)

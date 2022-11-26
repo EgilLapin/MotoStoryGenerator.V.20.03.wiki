@@ -1,5 +1,6 @@
-# Welcome to the Basic_Java_Practice wiki!
+# Welcome to the MotoStoryGenerator.V.20.03 wiki!
 ---IN PROGRESS---
+### Click Run in your favorite IDE and enjoy...
 
 Please do not take everything in this repository too seriously... 
 

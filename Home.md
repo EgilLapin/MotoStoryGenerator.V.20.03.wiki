@@ -19,3 +19,6 @@ Too lazy to create front-end, console logs are more fun anyway...
 [![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=EgilLapin_Basic_Java_Practice&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=EgilLapin_Basic_Java_Practice)
 [![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=EgilLapin_Basic_Java_Practice&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=EgilLapin_Basic_Java_Practice)
 [![Vulnerabilities](https://sonarcloud.io/api/project_badges/measure?project=EgilLapin_Basic_Java_Practice&metric=vulnerabilities)](https://sonarcloud.io/summary/new_code?id=EgilLapin_Basic_Java_Practice)
+
+![NINJA](https://img.shields.io/badge/NINJA|ZX666R-black?style=for-the-badge)
+

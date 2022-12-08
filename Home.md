@@ -14,7 +14,7 @@ Too lazy to create front-end, console logs are more fun anyway...
 
 > While reading the code, I recommend listening to [this](https://youtube.com/playlist?list=OLAK5uy_ld5a9KDRRfApZG6q3hRULeIFIvvnGPcgQ)!
 
-> After reading the code, I recommend watching to [this](https://www.youtube.com/watch?v=0jK0ytvjv-E)!
+> After reading the code, I recommend watching to [this](https://www.youtube.com/watch?v=0jK0ytvjv-E) and [this](https://www.youtube.com/watch?v=kdMG40wUCm4)!
 
 
 [![SonarCloud](https://github.com/EgilLapin/Basic_Java_Practice/actions/workflows/build.yml/badge.svg)](https://github.com/EgilLapin/Basic_Java_Practice/actions/workflows/build.yml)

@@ -11,6 +11,7 @@ Too lazy to create front-end, console logs are more fun anyway...
 > > Don't know how to clone a Git Project? Watch this: [IntelliJ IDEA. Cloning a Project from GitHub](https://www.youtube.com/watch?v=aBVOAnygcZw)
 
 > Before reading the code, I recommend watching [this](https://www.youtube.com/watch?v=QMDf5MSE0LQ)
+
 > While reading the code, I recommend listening to [this](https://youtube.com/playlist?list=OLAK5uy_ld5a9KDRRfApZG6q3hRULeIFIvvnGPcgQ)!
 
 

@@ -26,3 +26,5 @@ Too lazy to create front-end, console logs are more fun anyway...
 
 ![NINJA](https://img.shields.io/badge/NINJA|ZX666R-black?style=for-the-badge)
 
+[#KawasakiBoys](https://www.urbandictionary.com/define.php?term=Kawasaki%20Boys)
+
